@@ -1,5 +1,7 @@
 # Encyclopedie
 
+*Support du cursus « Concepteur Développeur d'Applications, spécialité iOS ». Code écrit par moi.*
+
 App iOS de découverte culturelle. Elle réunit deux sources : une sélection des 7 merveilles du monde et une recherche d'articles sur Wikipédia.
 
 ## Fonctionnalités
